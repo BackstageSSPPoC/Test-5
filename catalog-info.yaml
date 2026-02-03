@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Test-5
+  description: Python app that displays time - named Test-5
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/Test-5
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_Org/Test-5/main
+
+spec:
+  type: service
+  owner: development
+
+  lifecycle: experimental
